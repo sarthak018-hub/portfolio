@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sarthak Bagul | Portfolio</title>
+    <meta name="description" content="Portfolio of Sarthak Bagul - Future Software Engineer">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts: Outfit (Modern) & JetBrains Mono (Tech) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@300;400;600;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#main-nav" data-bs-offset="100">
+
+    <!-- Navigation -->
+    <nav id="main-nav" class="navbar navbar-expand-lg fixed-top navbar-dark blur-nav">
+        <div class="container">
+            <a class="navbar-brand fw-bold font-monospace" href="#">&lt;SB /&gt;</a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-outline-light rounded-pill px-4" href="mailto:sarthakbagul@example.com">Let's
+                            Talk</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home"
+        class="min-vh-100 d-flex align-items-center justify-content-center position-relative overflow-hidden section-padding">
+        <div class="glow-bg"></div>
+        <canvas id="hero-canvas"></canvas>
+        <div class="container text-center position-relative z-index-1">
+            <div data-aos="fade-up" data-aos-duration="1000">
+                <h5 class="text-accent font-monospace mb-3">Hello, world! I am</h5>
+                <div class="d-inline-block">
+                    <h1 class="display-1 fw-bolder mb-3 title-gradient typing-text">Sarthak Bagul</h1>
+                </div>
+                <p class="h4 text-light-muted mb-5">Building the future with <span class="text-primary">Code</span> &
+                    <span class="text-primary">AI</span>
+                </p>
+                <div class="d-flex justify-content-center gap-3">
+                    <a href="#projects" class="btn btn-primary d-flex align-items-center gap-2">View My Work <i
+                            class="fas fa-arrow-right"></i></a>
+                    <a href="#experience" class="btn btn-glass">My Journey</a>
+                </div>
+            </div>
+        </div>
+        <!-- Scroll Indicator moved outside container to stick to bottom of section -->
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- Experience Section (Timeline) -->
+    <section id="experience" class="section-padding bg-darker">
+        <div class="container">
+            <div class="row justify-content-center mb-5" data-aos="fade-up">
+                <div class="col-lg-8 text-center bg-darker">
+                    <h6 class="font-monospace text-accent">01. CAREER PATH</h6>
+                    <h2 class="section-title">Experience</h2>
+                </div>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="timeline-area">
+                        <!-- Item 1 -->
+                        <div class="timeline-item" data-aos="fade-left">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass-card p-4">
+                                <span class="date font-monospace">Internship</span>
+                                <h3 class="h4 fw-bold mt-2">Cyber Sanskar</h3>
+                                <div class="badge-custom mb-3">Software Development</div>
+                                <p class="text-light-muted">Gained valuable hands-on experience in software development
+                                    practices and worked on real-world projects, enhancing technical and professional
+                                    skills in a fast-paced environment.</p>
+                            </div>
+                        </div>
+
+                        <!-- Item 2 -->
+                        <div class="timeline-item" data-aos="fade-left" data-aos-delay="100">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass-card p-4">
+                                <span class="date font-monospace">Internship</span>
+                                <h3 class="h4 fw-bold mt-2">CodeTech IT Solution</h3>
+                                <div class="badge-custom mb-3">IT Solutions</div>
+                                <p class="text-light-muted">Contributed to innovative IT solutions, collaborated with
+                                    cross-functional teams to deliver quality code, and gained deep insights into the
+                                    full software development lifecycle.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-padding">
+        <div class="container">
+            <div class="row justify-content-center mb-5" data-aos="fade-up">
+                <div class="col-lg-8 text-center">
+                    <h6 class="font-monospace text-accent">02. PORTFOLIO</h6>
+                    <h2 class="section-title">Featured Projects</h2>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <!-- Project 1 -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up">
+                    <div class="project-card glass-card h-100 d-flex flex-column">
+                        <div class="card-icon-wrapper mb-4">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h3 class="h4 fw-bold mb-3">AI Interviewer</h3>
+                        <p class="text-light-muted flex-grow-1">A sophisticated AI-based interview preparation system
+                            designed to simulate real simulated interviews, analysis, and feedback.</p>
+                        <div class="tech-stack mt-3">
+                            <span>Python</span>
+                            <span>NLP</span>
+                            <span>AI/ML</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-card glass-card h-100 d-flex flex-column">
+                        <div class="card-icon-wrapper mb-4 text-warning">
+                            <i class="fas fa-search-location"></i>
+                        </div>
+                        <h3 class="h4 fw-bold mb-3">Hostel Finder</h3>
+                        <p class="text-light-muted flex-grow-1">A geolocation platform to locate nearby PGs and hostels.
+                            Real-time availability details making student accommodation seamless.</p>
+                        <div class="tech-stack mt-3">
+                            <span>Web Dev</span>
+                            <span>Maps API</span>
+                            <span>SQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-card glass-card h-100 d-flex flex-column">
+                        <div class="card-icon-wrapper mb-4 text-danger">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3 class="h4 fw-bold mb-3">Safe Road AI</h3>
+                        <p class="text-light-muted flex-grow-1">Advanced computer vision solution focused on road
+                            safety, accident prevention, and traffic analysis using ML algorithms.</p>
+                        <div class="tech-stack mt-3">
+                            <span>OpenCV</span>
+                            <span>Deep Learning</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section-padding bg-darker">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5 mb-5 mb-lg-0" data-aos="fade-right">
+                    <h6 class="font-monospace text-accent">03. SKILLS</h6>
+                    <h2 class="section-title mb-4">Technical<br>Proficiency</h2>
+                    <p class="text-light-muted mb-4">I possess a diverse set of skills ranging from low-level
+                        programming to modern web development and machine learning.</p>
+                    <a href="mailto:sarthakbagul@example.com" class="btn btn-outline-light">Download CV <i
+                            class="fas fa-download ms-2"></i></a>
+                </div>
+                <div class="col-lg-7" data-aos="fade-left">
+                    <div class="glass-card p-4 p-md-5">
+                        <div class="row g-4">
+                            <!-- Languages -->
+                            <div class="col-12">
+                                <h5 class="text-main mb-3 border-bottom border-secondary pb-2">Languages</h5>
+                                <div class="skill-tags">
+                                    <span><i class="fas fa-code me-2"></i>C</span>
+                                    <span><i class="fas fa-code me-2"></i>C++</span>
+                                    <span><i class="fab fa-java me-2"></i>Java</span>
+                                    <span><i class="fab fa-python me-2"></i>Python</span>
+                                    <span><i class="fab fa-js me-2"></i>JavaScript</span>
+                                </div>
+                            </div>
+
+                            <!-- Web -->
+                            <div class="col-12">
+                                <h5 class="text-main mb-3 border-bottom border-secondary pb-2">Web Technologies</h5>
+                                <div class="skill-tags">
+                                    <span><i class="fab fa-html5 me-2"></i>HTML5</span>
+                                    <span><i class="fab fa-css3-alt me-2"></i>CSS3</span>
+                                    <span><i class="fab fa-react me-2"></i>React.js</span>
+                                    <span><i class="fab fa-bootstrap me-2"></i>Bootstrap 5</span>
+                                </div>
+                            </div>
+
+                            <!-- Tools -->
+                            <div class="col-12">
+                                <h5 class="text-main mb-3 border-bottom border-secondary pb-2">Tools & Domains</h5>
+                                <div class="skill-tags">
+                                    <span><i class="fab fa-git-alt me-2"></i>Git/GitHub</span>
+                                    <span><i class="fas fa-brain me-2"></i>Machine Learning</span>
+                                    <span><i class="fas fa-layer-group me-2"></i>Data Structures</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <div class="row justify-content-center mb-5" data-aos="fade-up">
+                <div class="col-lg-8 text-center">
+                    <h6 class="font-monospace text-accent">04. GET IN TOUCH</h6>
+                    <h2 class="section-title">Contact Me</h2>
+                    <p class="text-light-muted mt-3">Have a project in mind or just want to say hi? Input your details
+                        below and I'll get back to you!</p>
+                </div>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+                    <form action="https://formsubmit.co/bagulsarthak02@gmail.com" method="POST"
+                        class="glass-card p-4 p-md-5">
+                        <!-- Honeypot for spammers -->
+                        <input type="text" name="_honey" style="display:none">
+                        <!-- Disable Captcha -->
+                        <input type="hidden" name="_captcha" value="false">
+
+
+                        <div class="mb-3">
+                            <label for="name" class="form-label text-main">Name</label>
+                            <input type="text" class="form-control" id="name" name="name" required
+                                placeholder="John Doe">
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label text-main">Email</label>
+                            <input type="email" class="form-control" id="email" name="email" required
+                                placeholder="john@example.com">
+                        </div>
+                        <div class="mb-4">
+                            <label for="message" class="form-label text-main">Message</label>
+                            <textarea class="form-control" id="message" name="message" rows="4" required
+                                placeholder="Your message here..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Send Message <i
+                                class="fas fa-paper-plane ms-2"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="py-4 text-center">
+        <div class="container">
+            <div class="social-links mb-4">
+                <a href="#" class="social-btn"><i class="fab fa-github"></i></a>
+                <a href="#" class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="social-btn"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p class="text-light-muted mb-0 font-monospace small">Designed & Built by Sarthak Bagul</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize Animate On Scroll
+        AOS.init({
+            once: true,
+            offset: 100,
+            duration: 800,
+        });
+
+        // Navbar blur effect on scroll
+        window.addEventListener('scroll', function () {
+            if (window.scrollY > 50) {
+                document.getElementById('main-nav').classList.add('scrolled');
+            } else {
+                document.getElementById('main-nav').classList.remove('scrolled');
+            }
+        });
+    </script>
+    <script src="particles.js"></script>
+</body>
+
+</html>
